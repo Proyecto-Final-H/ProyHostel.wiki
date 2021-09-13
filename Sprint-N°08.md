@@ -36,19 +36,19 @@ Estados reserva
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 26/07/2021</h3>
+<h3>Reunión día Jueves 26/08/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
-
+No pude hacer nada por que no me funciona el IDE Eclipse
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+Tratar de solucionar el problema
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-
+no me funciona el IDE Eclipse
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
 
 <h3>Mejorable</h3>
-
+Tuve que reestructurar en proyecto en otro lugar de trabajo con otro IDE Intellij IDEA
 <h3>Mejoras Concretas</h3>
 
 <h2>Revisión</h2>
+Estoy lejos de lo recomendable para el trabajo
