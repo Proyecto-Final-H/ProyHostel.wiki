@@ -38,17 +38,19 @@ Presentación de Calendario
 
 <h3>Reunión día Jueves 13/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Completamos la restructuracion del trabajo y aplicamos la funcion del calendario
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+Vamos a ver los estados de la Reserva
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-
+Se termino de trabajar con la nueva restructuración funcionando
 <h3>Mejorable</h3>
-
+los tiempos de trabajo
 <h3>Mejoras Concretas</h3>
-
+Esta fuincionando el trabajo
 <h2>Revisión</h2>
+
+Tengo que poder trabajar con el proyecto con mas eficiencia 
