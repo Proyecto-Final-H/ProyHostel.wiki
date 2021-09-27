@@ -17,22 +17,22 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 <h3>Reunión día  20/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en la estructuración del proyecto
+Trabajando en los estados de la Reserva.
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-Reserva
+Reserva 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h3>Reunión día  23/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en la estructuración del proyecto
+Trabajando en la los estados sin resultados satifactorios
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-Estructuración del proyecto
+Finalizar estados
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <h3>Reunión día Jueves 27/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Esta funcionando el trabajo subiendo a git 
+
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-Presentación de Calendario
+
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h3>Reunión día Jueves 30/09/2021</h3>
