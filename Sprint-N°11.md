@@ -1,8 +1,8 @@
 <div class="markdown-body">
 <p>Planificación para el día Lunes 01/10/2021, 20:00 hs</p>
 
-<p>Inicio del sprint:16/09/2021</p>
-<p>Fin del sprint: 04/10/2021</p>
+<p>Inicio del sprint:04/10/2021</p>
+<p>Fin del sprint: 18/10/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/11">Milestone (Sprint N°10):</a></h2>
