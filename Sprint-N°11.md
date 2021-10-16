@@ -23,19 +23,19 @@ Trabajando en los
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día  23/09/2021</h3>
+<h3>Reunión día  07/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 Trabajando en la los 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<h3>Reunión día Jueves 27/09/2021</h3>
+<h3>Reunión día Jueves 11/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 30/09/2021</h3>
+<h3>Reunión día Jueves 14/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
