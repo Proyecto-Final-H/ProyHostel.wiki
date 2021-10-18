@@ -8,6 +8,7 @@
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/11">Milestone (Sprint N°11):</a></h2>
 <li>issue #5 ABM Reservas continuar </li>
 <li>issue #12 Reporte de Caja </li>
+<li> #15 Implementacion Jasper Report</li>
 
 Product BackLog ISSUES Hostel
 Scrums diarios
