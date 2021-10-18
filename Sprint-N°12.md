@@ -8,6 +8,7 @@
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/12">Milestone (Sprint N°12):</a></h2>
 <li>issue #5 ABM Reservas continuar </li>
 <li>issue #12 Reporte de Caja </li>
+<li>issue #16 Implementacion App</li>
 
 Product BackLog ISSUES Hostel
 Scrums diarios
@@ -16,26 +17,26 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-<h3>Reunión día  04/10/2021</h3>
+<h3>Reunión día  18/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 Trabajando en los 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día  07/10/2021</h3>
+<h3>Reunión día  21/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 Trabajando en la los 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-<h3>Reunión día Jueves 11/10/2021</h3>
+<h3>Reunión día Jueves 25/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 14/09/2021</h3>
+<h3>Reunión día Jueves 28/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
