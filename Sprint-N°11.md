@@ -19,19 +19,20 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 <h3>Reunión día  04/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en los 
+Trabajando en las ISSue Reserva y Preparar caja para Reporte
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h3>Reunión día  07/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en la los 
+Trabajando en las ISSue Reserva y Preparar caja para Reporte
 <li>.¿Que planeamos hacer en los próximos días?:</li>
+Seguir con el mismo tema
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <h3>Reunión día Jueves 11/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Trabajando en las ISSue Reserva y Preparar caja para Reporte
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
@@ -45,10 +46,10 @@ Trabajando en la los
 
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-
+Seguimos avanzando
 <h3>Mejorable</h3>
-
+Podemos tener mejor rendimiento con el codigo
 <h3>Mejoras Concretas</h3>
-
+Esta funcionando 
 <h2>Revisión</h2>
-
+Tengo que trabajar mas con las conexiones entre clases
