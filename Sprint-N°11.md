@@ -39,7 +39,7 @@ Trabajando en las ISSue Reserva y Preparar caja para Reporte
 
 <h3>Reunión día Jueves 14/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Implementación de Jasper Report en el pom 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
