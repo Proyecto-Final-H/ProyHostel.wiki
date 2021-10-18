@@ -36,7 +36,7 @@ Trabajando en la los
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 14/09/2021</h3>
+<h3>Reunión día Jueves 14/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
