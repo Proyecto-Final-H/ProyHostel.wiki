@@ -1,8 +1,8 @@
 <div class="markdown-body">
 <p>Planificación para el día Lunes 01/10/2021, 20:00 hs</p>
 
-<p>Inicio del sprint:04/10/2021</p>
-<p>Fin del sprint: 18/10/2021</p>
+<p>Inicio del sprint:18/10/2021</p>
+<p>Fin del sprint: 28/10/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
 <h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/12">Milestone (Sprint N°12):</a></h2>
@@ -19,14 +19,14 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 <h3>Reunión día  18/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en los 
+
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h3>Reunión día  21/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando en la los 
+
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 <h3>Reunión día Jueves 25/10/2021</h3>
