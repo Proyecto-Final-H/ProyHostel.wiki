@@ -19,23 +19,25 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 <h3>Reunión día  18/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Trabajando con el Jasper report 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+tratar que funcione
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h3>Reunión día  21/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Ya esta funcionado el reporte de Caja pero una sola columna
 <li>.¿Que planeamos hacer en los próximos días?:</li>
+terminar con las otras columnas y si podemos terminar con el otro reporte
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
+
 <h3>Reunión día Jueves 25/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Todavia no me esta funcionado el listado entero de Caja
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-
+terminar caja reporte
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-
+si con la inclusión de los otros datos al reporte
 <h3>Reunión día Jueves 28/09/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
