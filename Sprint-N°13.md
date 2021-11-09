@@ -38,19 +38,19 @@ Todavia no me esta funcionado el listado entero de Caja
 terminar caja reporte
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 si con la inclusión de los otros datos al reporte
-<h3>Reunión día Jueves 28/09/2021</h3>
+<h3>Reunión día Jueves 28/10/2021</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-
+Trabaje con los reportes 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
 
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
 <h2>Retrospectiva</h2>
 <h3>Bien</h3>
-
+Adelantamos bastante
 <h3>Mejorable</h3>
 
 <h3>Mejoras Concretas</h3>
 
 <h2>Revisión</h2>
-
+me esta constando pero le estoy metiendo tiempo
