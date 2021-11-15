@@ -5,7 +5,7 @@
 <p>Fin del sprint: 11/11/2021</p>
 <p>Scrums diarios: Lunes y Viernes 18 Hs, con una duración máxima de 30 min.</p>
 
-<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/12">Milestone (Sprint N°12):</a></h2>
+<h2><a href="https://github.com/Proyecto-Final-H/ProyectoHostel/milestone/14">Milestone (Sprint N°14):</a></h2>
 <li>issue #5 ABM Reservas continuar </li>
 <li>issue #12 Reporte de Gastos </li>
 <li>issue #16 Implementacion App</li>
