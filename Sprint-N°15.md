@@ -18,28 +18,28 @@ Pablo: Como Scrum master para este Sprint me voy a realizar las siguientes pregu
 
 ¿Que hiciste anteriores dias?, ¿Que vas a hacer hoy?, ¿Algo te impide realizar tu tarea?
 
-<h3>Reunión día  01/11/2021</h3>
+<h3>Reunión día  17/01/2022</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Trabajando con el Jasper report 
+ 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-tratar que funcione
+
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día  04/11/2021</h3>
+<h3>Reunión día  21/01/2022</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Ya esta funcionado el reporte de GAstos pero una sola columna
+
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-terminar con las otras columnas
+
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
 
-<h3>Reunión día Jueves 08/11/2021</h3>
+<h3>Reunión día Jueves 24/01/2022</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
-Todavia no me esta funcionado el listado entero de GAstos
+
 <li>.¿Que planeamos hacer en los próximos días?:</li>
-terminar Gastos reporte
+
 <li>.¿Tuvimos algún inconveniente que nos impida realizar llevar a cabo las tareas?:</li>
-si con la inclusión de los otros datos al reporte
-<h3>Reunión día Jueves 11/11/2021</h3>
+
+<h3>Reunión día Jueves 28/01/2022</h3>
 <li>.¿Que hicimos hasta el momento?:</li>
 
 <li>.¿Que planeamos hacer en los próximos días?:</li>
