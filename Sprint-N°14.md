@@ -49,8 +49,9 @@ si con la inclusión de los otros datos al reporte
 <h3>Bien</h3>
 
 <h3>Mejorable</h3>
-
+Debo mejorar el trabajo con la aplicacion
 <h3>Mejoras Concretas</h3>
-
+Pude solucionar problemas con el Jasper Report
 <h2>Revisión</h2>
+Pude Entregar algo andando
 
